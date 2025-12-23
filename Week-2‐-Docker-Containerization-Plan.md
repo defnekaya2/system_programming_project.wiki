@@ -1,14 +1,23 @@
-Week 2 has started.
-Please create a new branch from develop.
+#Week 2- Student 1(Defne Kaya) Report
+## Responsibilities
+- Branch strategy definition
+- Contribution and PR rules
+- Issue and project board management
+- Team coordination
 
-Branch format:
-studentX-week2-docker
+## Completed Tasks
+- Branch strategy added to README
+- Contribution rules documented
+- Docker-related issues created
+- Project board updated
 
-Example:
-student2-week2-docker
+## Pull Requests
+- PR #XX: Branch strategy and contribution rules
 
-##Branch Strategy
-- main: stable release branch
-- develop: active development branch
-- studentX-weekY-topic: feature branches
-All changes must be merged via Pull Request.
+## Meetings
+- Weekly meeting held
+- Notes added to Wiki
+
+## Notes
+All changes were merged via Pull Request.
+No direct push was used.
