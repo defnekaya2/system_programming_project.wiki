@@ -21,3 +21,4 @@
 ## Notes
 All changes were merged via Pull Request.
 No direct push was used.
+Branch protection rules were tested and verified in Week 2.
