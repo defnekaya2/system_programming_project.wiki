@@ -78,4 +78,4 @@ GitHub Actions workflow creation
 
 Test automation plan
 
-Verify GitHub board and task assignment for Week 2 tasks
+Verify GitHub board and task assignment for Week 2 tasks --> [[Week 2‐ Docker Containerization Plan]]
