@@ -93,7 +93,7 @@ Summary
 
 Defne Kaya: Student 1 tasks + Student 3 tasks – Completed
 
-Züleyha Gönül: Docker & PostgreSQL setup – Completed
+Züleyha Gönül: Docker & PostgreSQL setup , configure volumes and internal network – Completed
 
 
 All branch protection, PR workflow, Docker, and database environment tests were successful.
