@@ -103,7 +103,7 @@ Updated project board: moved completed tasks to Done, ensured visibility.
 
 
 
-##Summary
+## Summary
 
 Defne Kaya: Student 1 tasks + Student 3 tasks – Completed
 
@@ -112,4 +112,6 @@ Züleyha Gönül: Docker & PostgreSQL setup , configure volumes and internal net
 
 All branch protection, PR workflow, Docker, and database environment tests were successful.
 
+
+For next week's wiki page:
 [[Week 3- C++ Application Development]]
