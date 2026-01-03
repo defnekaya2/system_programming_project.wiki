@@ -1,9 +1,9 @@
-##Objective
+## Objective
 
 Week 3 focused on developing the core C++ application structure and preparing database integration for the Student Information System.
 
 
-##Development Summary
+## Development Summary
 Updated main.cpp for application flow
 Introduced service-based structure for student operations
 Created database access layer
@@ -18,7 +18,7 @@ GitHub suggested workflow templates, indicating that CI/CD setup is pending.
 This has been identified as an improvement point for the next development phase.
 
 
-Team Contributions (Week 3)
+## Team Contributions (Week 3)
 Student 1- Defne Kaya – Project Manager
 Coordinated Week 3 development tasks
 Reviewed code structure changes
@@ -34,7 +34,7 @@ Continued Docker and CI/CD preparation
 Planned CI pipeline configuration
 
 
-##Outcome
+## Outcome
 Core C++ project structure completed
 Database abstraction established
 Project ready for full CRUD implementation
