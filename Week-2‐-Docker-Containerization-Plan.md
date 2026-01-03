@@ -28,7 +28,7 @@ Branch protection rules were tested and verified in Week 2.
 
 Week 2 – Defne Kaya
 
-Overview
+## Overview
 In Week 2, Student 1 completed all personal tasks as well as tasks for Student 3. Student 2 completed their own tasks (Docker setup, PostgreSQL service). This report summarizes all activities, PRs, branches, issues, and environment setup.
 
 Branch Strategy & Repository Setup
@@ -39,7 +39,7 @@ develop: active development branch for feature merges.
 
 studentX-week2-topic: feature branches for individual tasks. also have topic of week in the branch name.
 
-Actions Taken:
+## Actions Taken:
 
 Created a feature branch for personal work (Student 1) and Student 3 tasks.
 
@@ -47,7 +47,7 @@ Verified branch protection by attempting a test push to develop (rejected as exp
 
 Added branch strategy, contribution rules, and PR workflow to README.md and mirrored in Wiki.
 
-Contribution & PR Rules
+## Contribution & PR Rules
 
 All commits must have meaningful messages.
 
@@ -89,7 +89,7 @@ Linked all issues to PRs.
 
 Updated project board: moved completed tasks to Done, ensured visibility.
 
-Summary
+##Summary
 
 Defne Kaya: Student 1 tasks + Student 3 tasks – Completed
 
