@@ -29,7 +29,9 @@ Branch protection rules were tested and verified in Week 2.
 Week 2 – Defne Kaya
 
 ## Overview
-In Week 2, Student 1 completed all personal tasks as well as tasks for Student 3. Student 2 completed their own tasks (Docker setup, PostgreSQL service). This report summarizes all activities, PRs, branches, issues, and environment setup.
+-In Week 2, Student 1 completed all personal tasks as well as tasks for Student 3. Student 2 completed their own tasks (Docker setup, PostgreSQL service). 
+-This report summarizes all activities, PRs, branches, issues, and environment setup.
+
 
 Branch Strategy & Repository Setup
 
@@ -39,6 +41,8 @@ develop: active development branch for feature merges.
 
 studentX-week2-topic: feature branches for individual tasks. also have topic of week in the branch name.
 
+
+
 ## Actions Taken:
 
 Created a feature branch for personal work (Student 1) and Student 3 tasks.
@@ -46,6 +50,8 @@ Created a feature branch for personal work (Student 1) and Student 3 tasks.
 Verified branch protection by attempting a test push to develop (rejected as expected).
 
 Added branch strategy, contribution rules, and PR workflow to README.md and mirrored in Wiki.
+
+
 
 ## Contribution & PR Rules
 
@@ -59,11 +65,15 @@ PR description should include: What is done, How to test, Related Issue.
 
 PRs for Student 3 tasks (C++ setup, database skeleton) were created and merged by Student 1.
 
-Student Tasks Completed by Defne Kaya
+
+
+Student Tasks Completed by Defne Kaya:
 
 Student 1: Branch strategy, contribution rules, PR workflow – Completed
 
 Student 3: C++ application skeleton, database connection, environment variables – Completed
+
+
 
 Student tasks completed by Züleyha Gönül:
 
@@ -77,6 +87,8 @@ Defne Kaya verified environment by running Docker compose up and checking contai
 
 Issues & Project Board
 
+
+
 Created issues:
 
 Branch strategy and commit rules 
@@ -89,6 +101,8 @@ Linked all issues to PRs.
 
 Updated project board: moved completed tasks to Done, ensured visibility.
 
+
+
 ##Summary
 
 Defne Kaya: Student 1 tasks + Student 3 tasks – Completed
@@ -97,3 +111,5 @@ Züleyha Gönül: Docker & PostgreSQL setup , configure volumes and internal net
 
 
 All branch protection, PR workflow, Docker, and database environment tests were successful.
+
+[[Week 3- C++ Application Development]]
