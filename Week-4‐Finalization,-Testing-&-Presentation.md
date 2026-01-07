@@ -1,14 +1,14 @@
-## Week 4 – Final System Integration & Delivery
+
 
 ## 1. Final System Integration Testing
 
-### Performed Tests
+Performed Tests
 - Application and PostgreSQL containers were started together using Docker Compose.
 - Communication between containers was verified.
 - Port mappings were tested.
 - Container startup order and runtime stability were checked.
 
-### Commands Used
+ Commands Used
 docker compose down
 docker compose pull
 docker compose up -d
@@ -23,17 +23,17 @@ docker ps
 
 ## 2. CI/CD Pipeline – Final Check
 
-### Pipeline Verification
+ Pipeline Verification
 - GitHub Actions workflows were reviewed.
 - Failed pipeline runs were analyzed.
 - Missing dependencies (libpqxx) were added.
 - CMake and build configuration issues were fixed.
 
-### Observations
+ Observations
 - Initial pipeline runs failed due to configuration errors.
 - Final pipeline runs completed successfully (green check).
 
-### Result
+ Result
 - CI pipeline is stable.
 - Project builds automatically on push and pull requests.
 
@@ -41,26 +41,25 @@ docker ps
 
 ## 3. Final Documentation Update
 
-### Updated Files
+Updated Files
 - README.md – Project overview
 - INSTALL.md – Installation instructions
 - MANUAL.md – Application usage guide
 - CONTRIBUTING.md – Contribution rules
 
-### Commands Used
+Commands Used
 git add .
 git commit -m "docs: finalize documentation"
 git push
 
-### Result
+Result
 - Documentation is complete and consistent.
 - Project is ready for submission.
 
 ---
 
 ## 4. Release Readiness
-
-### Final Checks
+Final Checks
 - Docker images built and tested.
 - Multi-container setup verified.
 - CI/CD pipeline validated.
