@@ -38,3 +38,5 @@ Planned CI pipeline configuration
 Core C++ project structure completed
 Database abstraction established
 Project ready for full CRUD implementation
+
+For the next page week 4: [[## Week 4 – Final System Integration & Delivery]]
